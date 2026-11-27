@@ -1,0 +1,21 @@
+{
+  "$comment": "Cấu hình mẫu kết nối Zuno CAD MCP Server (mcp_zunocad) cho các AI Clients (Claude Desktop, Cursor, Antigravity, VS Code)",
+  "mcpServers": {
+    "zunocad": {
+      "command": "python",
+      "args": [
+        "-m",
+        "mcp_zunocad.server"
+      ],
+      "cwd": "D:\\Git\\Tool\\mcp_zunocad",
+      "env": {
+        "PYTHONPATH": "D:\\Git\\Tool\\mcp_zunocad\\src",
+        "ZSDX_FIND_REPLACE_PATH": "D:\\Git\\Tool\\zsdx_find_replace",
+        "ZUNOCAD_PROGID": "zwDrawCAD.Application",
+        "ZUNOCAD_AUTO_BACKUP": "true",
+        "ZUNOCAD_ENABLE_SCRIPT_EXEC": "false",
+        "ZUNOCAD_LOG_LEVEL": "INFO"
+      }
+    }
+  }
+}
